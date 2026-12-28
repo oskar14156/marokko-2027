@@ -2,21 +2,16 @@
 
 # Vor der Abfahrt und unterwegs
 
-## Zwei Entscheidungen vor dem Buchen
+## Vor dem Buchen
 **Wüste.** Das [österreichische Außenministerium](https://www.bmeia.gv.at/reise-services/reiseinformation/land/marokko/) warnt vor Reisen in entlegene Saharazonen Südmarokkos, besonders an der Grenze zu Algerien. Die genaue Lage des Camps ist offen. Vor Reservierung und erneut vor Abfahrt aktuelle Hinweise, Route und Deckung der Reiseversicherung prüfen. Bei betroffener oder unklarer Lage die Wüstenetappe auslassen. Eine geführte Tour hebt eine Reisewarnung nicht auf.
 
-**Atlas.** Am 01.01. und am Morgen des 03.01. [Wetterwarnungen](https://www.marocmeteo.ma/) und [Straßeninformationen](https://www.equipement.gov.ma/) prüfen, im Hotel nach dem Tizi n’Tichka fragen. Bei Schnee, Sperre oder Unklarheit auf der Westseite bleiben. Keine Pisten als Umfahrung. Bei Hochwasser niemals durch fließendes Wasser fahren.
+**Straßen und Wasser.** Am Vorabend und morgens [Wetterwarnungen](https://vigilance.marocmeteo.ma/) und [Straßeninformationen](https://www.equipement.gov.ma/) prüfen. Die N10 ersetzt den Tizi n’Tichka. Keine Pisten als Umfahrung. Bei Gewitter oder Hochwasser Schluchten und Bachbetten meiden. Das BMEIA empfiehlt für Wüstentouren und übliche Rundreisen offizielle Veranstalter. Bergtouren nur mit lokalem Guide.
 
 ## Plan B mit denselben Flügen
-Bei gesperrtem Pass ab Marrakesch alle betroffenen Unterkünfte sofort umbuchen. Zeiten sind grobe Fahrzeiten.
-- 02.01. wie geplant Marrakesch.
-- 03.01. Marrakesch zu Fuß, Bahia-Palast, Souks, zweite Nacht Marrakesch.
-- 04.01. [Nach Essaouira](https://www.google.com/maps/dir/?api=1&origin=Marrakech&destination=Essaouira&travelmode=driving), 3–4 h. Hafen, Stadtmauer, Medina. Nacht Essaouira.
-- 05.01. [Küstenstraße nach Taghazout](https://www.google.com/maps/dir/?api=1&origin=Essaouira&destination=Taghazout&travelmode=driving&waypoints=Imsouane), 4–5 h mit Abstecher. Imsouane nur bei guter Straße. Nacht Taghazout.
-- 06.01. Taghazout und Tamraght, zweite Nacht Taghazout. Bei trockenem Wetter optional Paradise Valley mit lokaler Auskunft, bei Regen keine Schlucht.
-- 07.01. [Nach Taroudant](https://www.google.com/maps/dir/?api=1&origin=Taghazout&destination=Taroudant&travelmode=driving), 2–3 h. Mauern und Markt. Nacht Taroudant.
-- 08.01. [Zurück Richtung Agadir](https://www.google.com/maps/dir/?api=1&origin=Taroudant&destination=Agadir+Al+Massira+Airport&travelmode=driving&waypoints=Agadir), 2–3 h. Promenade, tanken, letzte Nacht beim Flughafen.
-- 09.01. unverändert. Wenn erst im Dadès die Wüste entfällt, am 05.01. nach der Todra-Schlucht zurück nach Boumalne, am 06.01. über Ouarzazate nach Agdz, am 07.01. nach Taroudant und am 08.01. zum Flughafenhotel. So bleibt der Rückflug abgesichert.
+- Bei später Landung am 02.01. vom Flughafen direkt zur Unterkunft in Aourir. [Direkte Route](https://www.google.com/maps/dir/?api=1&origin=Agadir+Al+Massira+Airport&destination=Aourir+Morocco&travelmode=driving).
+- Wenn die N10 am 03.01. gesperrt bleibt, an der Küste bleiben. 03.01. Taghazout, 04.–05.01. Essaouira, 06.01. Aourir, 07.01. Taroudant bei freier Strecke, 08.01. Agadir und Flughafenhotel. Betroffene Nächte sofort umbuchen.
+- Entfällt nur die Wüstenregion, am 05.01. nach Todra zurück nach Boumalne, am 06.01. über Ouarzazate nach Agdz, am 07.01. nach Taroudant und am 08.01. Souk El Had und Atlantik vor dem Flughafenhotel. [Rückweg ab Todra](https://www.google.com/maps/dir/?api=1&origin=Gorges+du+Todgha&destination=Boumalne+Dades&travelmode=driving).
+- 09.01. 07:30 Rückgabe am AGA, 10:50 Heimflug.
 
 ## Packen und vorbereiten
 - [ ] Für österreichische Staatsbürger laut BMEIA Reisepass bei Einreise mindestens sechs Monate gültig. Für andere Staatsangehörigkeiten eigene Einreisebedingungen prüfen.

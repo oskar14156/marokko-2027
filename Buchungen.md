@@ -19,15 +19,18 @@ Jede Zeile ist eine Nacht mit Abreise am Folgetag. Die Namen sind Suchvorschläg
 
 | Nacht | Erste Wahl | Bei der Anfrage klären |
 |---|---|---|
-| 02.–03.01. | [Hôtel Ali](https://www.google.com/maps/search/?api=1&query=Hotel+Ali+Marrakech+Jemaa+el+Fna) · [Suche](https://www.booking.com/searchresults.de.html?ss=Marrakech+Medina+Morocco&checkin=2027-01-02&checkout=2027-01-03&group_adults=2&no_rooms=1) | Parkplatz außerhalb der Medina mit Pin, Weg zu Fuß, späte Anreise |
+| 02.–03.01. | [Hotel Littoral](https://www.google.com/maps/search/?api=1&query=Hotel+Littoral+Aourir) · [Suche](https://www.booking.com/searchresults.de.html?ss=Aourir+Morocco&checkin=2027-01-02&checkout=2027-01-03&group_adults=2&no_rooms=1) | Gepäck ab 13 Uhr, Parkplatz, Taxi zum Strand, Frühstück um 07 Uhr |
 | 03.–04.01. | [Bagdad Café](https://www.google.com/maps/search/?api=1&query=Bagdad+Cafe+Ait+Ben+Haddou) · [Suche](https://www.booking.com/searchresults.de.html?ss=Ait+Ben+Haddou+Morocco&checkin=2027-01-03&checkout=2027-01-04&group_adults=2&no_rooms=1) | Parkplatz, Abendessen, Heizung |
 | 04.–05.01. | [Chez Pierre](https://www.google.com/maps/search/?api=1&query=Chez+Pierre+Dades+Morocco) · [Suche](https://www.booking.com/searchresults.de.html?ss=Boumalne+Dades+Morocco&checkin=2027-01-04&checkout=2027-01-05&group_adults=2&no_rooms=1) | Zeit von der N10, Abendessen, Frühstück vor 08:00 |
 | 05.–06.01. | [Kanz Erremal](https://www.kanzerremal.com/) · [Suche](https://www.booking.com/searchresults.de.html?ss=Merzouga+Morocco&checkin=2027-01-05&checkout=2027-01-06&group_adults=2&no_rooms=1) | Befestigte Zufahrt oder Transfer, Gepäck und Auto am 06.01. |
-| 06.–07.01. | [Mouhou Standard Camp](https://www.mouhoudesertcamp.com/standard-camps/) · [Hotelalternative](https://www.booking.com/searchresults.de.html?ss=Merzouga+Morocco&checkin=2027-01-06&checkout=2027-01-07&group_adults=2&no_rooms=1) | Ab 40 € pro Person laut Anbieter. Treffpunkt, genaue Lage, Bettzeug, Sanitäranlagen, Essen, Transport in beide Richtungen und Rückkehr bis 09:30 bestätigen |
+| 06.–07.01. | [Mouhou Standard Camp](https://www.mouhoudesertcamp.com/standard-camps/) · [Hotelalternative](https://www.booking.com/searchresults.de.html?ss=Merzouga+Morocco&checkin=2027-01-06&checkout=2027-01-07&group_adults=2&no_rooms=1) | Ab 40 € pro Person laut Anbieter. Treffpunkt, genaue Lage, Bettzeug, Sanitäranlagen, Essen, Transport in beide Richtungen und Rückkehr bis 09:00 bestätigen |
 | 07.–08.01. | [Dar Qamar](https://dar-qamar.com/) · [Suche](https://www.booking.com/searchresults.de.html?ss=Agdz+Morocco&checkin=2027-01-07&checkout=2027-01-08&group_adults=2&no_rooms=1) | Parkplatz, Heizung, frühes Frühstück |
 | 08.–09.01. | [Villa du Souss](https://www.booking.com/hotel/ma/villa-du-souss.en-gb.html?checkin=2027-01-08&checkout=2027-01-09&group_adults=2&no_rooms=1) · [Suche](https://www.booking.com/searchresults.de.html?ss=Agadir+Al+Massira+Airport&checkin=2027-01-08&checkout=2027-01-09&group_adults=2&no_rooms=1) | Tor ab 06:00 offen, am Abend zahlen, Route zum Rückgabeplatz prüfen |
 
 Wenn der Preis zu hoch ist, auf der Suche ein Privatzimmer mit eigenem Bad, Heizung und Parkplatz wählen. Endpreis für beide einschließlich Ortstaxe vergleichen. Für die Atlasetappen flexibel stornierbare Zimmer vorziehen.
+
+## Quad und Camp
+Am 28.12. bei [Merzouga 4x4](https://merzouga4x4.com/es/actividades/excursion-en-quad/) zwei Einzelquads ohne Begleitung für den 06.01. ab 09:00 angefragt. Preis, Gebiet, Pin, Rückholung und Versicherung offen. Ohne klare Zusage entfällt die Fahrt. Bei Mouhou die Kombination Kamel hin und früher Jeep zurück ohne Aufpreis vorab bestätigen lassen. Hoteltransfer und Taxi am Atlantik separat kalkulieren.
 
 ## Budget
 Die folgenden Beträge sind ein Rechenbeispiel für die Gruppe. Sie sind keine zugesagten Hotel- oder Tagespreise.
@@ -35,13 +38,13 @@ Die folgenden Beträge sind ein Rechenbeispiel für die Gruppe. Sie sind keine z
 | Posten | Rechnung | Zusammen |
 |---|---|---:|
 | Auto mit Schutz | Suchpreis | 240 € |
-| Treibstoff | 1.700 km × 6 l/100 km × angenommene 1,20 €/l | 122,40 € |
-| Zimmer | 6 Nächte × 60 € pro Zimmer als Ziel | 360 € |
-| Camp | 2 × 50 € eingeplant | 100 € |
+| Treibstoff | 1.800 km × 6 l/100 km × angenommene 1,20 €/l | 129,60 € |
+| Zimmer | 6 Nächte × 80 € pro Zimmer als Ziel | 480 € |
+| Camp | 2 × 40 € ab Anbieterpreis | 80 € |
 | Essen und Wasser | 7 volle Tagesbudgets × 20 € × 2 | 280 € |
 | Maut, Parken, kleine Gebühren | Reserve | 50 € |
 | Eintritte und Führungen | Reserve | 80 € |
-| **Summe** | **616,20 € pro Person** | **1.232,40 €** |
+| **Summe** | **669,80 € pro Person** | **1.339,60 €** |
 
 Zusätzlich 100 € Puffer pro Person vorsehen. Flugpreis, Wien–BTS retour, Zusatzgepäck, Reiseversicherung, mobile Daten und optionale Quad- oder Jeepfahrten fehlen in der Rechnung. Falls das Camp ausfällt, Campbetrag durch zweite Hotelnacht ersetzen. Belege täglich sammeln. Bei gleichmäßiger Teilung bekommt die Person, die mehr bezahlt hat, die halbe Differenz zurück.
 
@@ -56,4 +59,4 @@ Zusätzlich 100 € Puffer pro Person vorsehen. Flugpreis, Wien–BTS retour, Zu
 
 **Camp**
 
-> Hello, we are two adults looking for one night on 6 January 2027. Please confirm the exact camp and meeting point coordinates, route, safe parking for a normal rental car, total price for two, dinner, breakfast, blankets, camel ride or 4x4 transfer, weather cancellation terms and return to our car by 09:30 on 7 January.
+> Hello, we are two adults looking for one night on 6 January 2027. Please confirm the exact camp and meeting point coordinates, route, safe parking for a normal rental car, total price for two, dinner, breakfast, blankets, camel ride or 4x4 transfer, weather cancellation terms and return to our car by 09:00 on 7 January.

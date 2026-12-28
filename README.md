@@ -1,34 +1,43 @@
-# Marokko · 2.–9. Jänner 2027
-**Bratislava → Agadir → Marrakesch → Hoher Atlas → Dadès → Merzouga → Agdz → Agadir → Bratislava**
+# Vom Atlantik zu den Dünen
+**02.–09. Jänner 2027 · zwei Reisende · sieben Nächte · zwei eingetragene Fahrer vorausgesetzt**
 
-Stand 28.12.2026 · Zwei Reisende, zwei Fahrer angenommen · Alle Uhrzeiten lokal. **Nur die beiden Flüge sind gebucht.** Flugzeiten laut Winterflugplan, vor Abfahrt mit der Wizz-App abgleichen. Wer unterwegs mitliest, öffnet beim jeweiligen Datum die Tagesanleitung und dort die Navigation.
+- 02.01. W6 2609 · Bratislava BTS 06:30 → Agadir AGA 10:15
+- 09.01. W6 2610 · Agadir AGA 10:50 → Bratislava BTS 16:15
 
-| Tag | Ziel und Höhepunkt | Am Steuer¹ | Wir schlafen in | Details |
-|---|---|---:|---|---|
-| Sa 02.01. | Ankunft, Autobahn, Abendmarkt | 3½–4 h | Marrakesch | [Tag 1](Tage.md#tag-1) |
-| So 03.01. | Atlaspass, Lehmdorf Aït Ben Haddou | 4–5 h | Aït Ben Haddou | [Tag 2](Tage.md#tag-2) |
-| Mo 04.01. | Ouarzazate, Skoura, Felsformationen | 3½–4½ h | Dadès | [Tag 3](Tage.md#tag-3) |
-| Di 05.01. | Todra-Schlucht, erste Dünen | 5–6 h | Merzouga im Hotel | [Tag 4](Tage.md#tag-4) |
-| Mi 06.01. | Khamlia, Sonnenuntergang, Sterne | 0–1 h | Camp oder Hotel | [Tag 5](Tage.md#tag-5) |
-| Do 07.01. | Rissani, N’Kob, Drâa-Oase | 5–6 h | Agdz | [Tag 6](Tage.md#tag-6) |
-| Fr 08.01. | Safranregion, Stadtmauer, zurück zum Flughafen | 6½–8 h | bei Agadir | [Tag 7](Tage.md#tag-7) |
-| Sa 09.01. | Auto abgeben und Heimflug | 15–45 min | zu Hause | [Tag 8](Tage.md#tag-8) |
+Flüge laut persönlicher Übersicht. Alle Zeiten lokal. In Marokko gilt GMT, Bratislava liegt im Jänner eine Stunde voraus. Nur die Flüge sind als gebucht bekannt. Die Quad-Anfrage ist offen.
 
-¹ Konservative Planwerte ohne Pausen, keine Live-Verkehrsdaten. Rund 1.600–1.800 km, etwa 28–35 Stunden am Steuer. Das ist eine intensive Rundreise. Marrakesch bekommt einen Abend, die Sahara zwei Nächte. Für einen Badetag reicht die Zeit nicht.
+[Tagesplan mit Fotos und Karten](Tage.md) · [14 Alternativen im Bild](Highlights.md) · [Buchungen](Buchungen.md) · [Plan B](Unterwegs.md)
 
-## Was als Nächstes zu tun ist
-1. [Auto, Kosten und Reservierungstexte](Buchungen.md) öffnen. Beide Fahrer prüfen, schriftliche Bestätigung für die Rückgabe um 07:30 einholen.
-2. [Sicherheitsentscheidung](Unterwegs.md) lesen. Für die Wüste die genaue Lage von Treffpunkt, Strecke und Camp vorab klären. Bei Zweifel die kürzere Route wählen.
-3. [Alle sieben Nächte](Buchungen.md#unterkünfte) reservieren. Parkplätze und Heizung bestätigen. Die erste und die letzte Nacht besonders sorgfältig planen.
-4. Anreise nach Bratislava und Rückfahrt nach Wien organisieren. Am 02.01. um **04:00 am Terminal BTS**, am 09.01. um **07:30 bei der Autorückgabe AGA** sein.
-5. Sobald etwas bestätigt ist, in der Tabelle den Status und den tatsächlichen Preis ergänzen. Tickets, Passkopien, Zahlungsdaten und Buchungscodes separat aufbewahren. Dieses Repo ist privat. Wer mitlesen soll, braucht eine Einladung.
+<a href="https://whereintheworldisnina.com/wp-content/uploads/2018/03/sunset-surf-taghazout.jpg"><img src="https://whereintheworldisnina.com/wp-content/uploads/2018/03/sunset-surf-taghazout.jpg" width="270" alt="Taghazout am Atlantik"></a> <a href="https://upload.wikimedia.org/wikipedia/commons/9/98/The_zigzagging_road_of_the_Dades_Gorge_in_southern_Morocco.jpg"><img src="https://upload.wikimedia.org/wikipedia/commons/9/98/The_zigzagging_road_of_the_Dades_Gorge_in_southern_Morocco.jpg" width="270" alt="Dadès-Serpentinen"></a> <a href="https://www.mouhoudesertcamp.com/wp-content/uploads/2022/04/Standard-desert-camp-merzouga.jpg"><img src="https://www.mouhoudesertcamp.com/wp-content/uploads/2022/04/Standard-desert-camp-merzouga.jpg" width="270" alt="Mouhou Standard"></a>
 
-## Flugübersicht
-| Status | Datum | Flug laut Flughafen | Abflug | Ankunft |
-|---|---|---|---|---|
-| Gebucht | Sa 02.01. | Wizz Air W6 2609 | Bratislava BTS 06:30 | Agadir Al Massira AGA 10:15 |
-| Gebucht | Sa 09.01. | Wizz Air W6 2610 | Agadir AGA 10:50 | Bratislava BTS 16:15 |
+**Im Browser ansehen** · [Reiseplan](Marokko-Atlantik-Sahara.html) und [Fotogalerie](Highlights.html) in GitHub öffnen, über „Download raw file“ speichern und lokal im Browser öffnen. Auf GitHub selbst zeigen die Markdown-Seiten die Bilder direkt. Bildquellen stehen unter den jeweiligen Motiven im Tagesplan. Fotos und Google Maps brauchen Internet. Die Tageszeiten und Checklisten stehen auch im heruntergeladenen Text.
 
-[Abflüge BTS](https://www.bts.aero/en/flights/flight-schedule-winter-2026-27/departures/) · [Ankünfte BTS](https://www.bts.aero/en/flights/flight-schedule-winter-2026-27/arrivals/) · [Wizz Air](https://www.wizzair.com/) · [Checklisten und Ausweichroute](Unterwegs.md)
+## Unsere Route
+Aourir statt einer ersten Nacht in Marrakesch. Der Südweg über die N10 wiederholt sich teilweise, dafür bleibt Zeit für den Atlantik. Die Studios wären ein Tausch gegen Amridil. Erg Chigaga, Marrakesch und der hohe Atlaspass entfallen.
 
-Flugpreis, Gepäck und Sitzplätze aus der persönlichen Buchung übernehmen. Frühere Entwürfe mit Landung in Marrakesch, Abflug am 10.01. oder Umstieg in Sofia sind überholt.
+| Tag | Etappe | Am Steuer | Nacht |
+|---|---|---|---|
+| [Sa 02.01.](Tage.md#tag-1) | Agadir → Aourir → Paradise Valley → Taghazout → Aourir | 2½–3½ h | Aourir |
+| [So 03.01.](Tage.md#tag-2) | Aourir → Taroudant → Taliouine → Tazenakht → Aït Ben Haddou | 6–7 h | Aït Ben Haddou |
+| [Mo 04.01.](Tage.md#tag-3) | Aït Ben Haddou → Skoura → Rosental → Dadès | 4–5 h | Dadès |
+| [Di 05.01.](Tage.md#tag-4) | Dadès → Tinghir → Todra → Erfoud → Merzouga | 5–6 h | Merzouga |
+| [Mi 06.01.](Tage.md#tag-5) | Merzouga → Hassi Labied → Treffpunkt im Ort → Camp | 0–1 h | Camp oder Hotel |
+| [Do 07.01.](Tage.md#tag-6) | Merzouga → Rissani → Alnif → N’Kob → Agdz | 5–6 h | Agdz |
+| [Fr 08.01.](Tage.md#tag-7) | Agdz → Tazenakht → Taliouine → Flughafenregion | 6½–8 h | bei AGA |
+| [Sa 09.01.](Tage.md#tag-8) | Villa du Souss → Agadir Al Massira → Bratislava | ¼–¾ h | zu Hause |
+
+**Rund 29–37 Stunden am Steuer.** Die ursprünglichen 29 Stunden wären der günstige Rand. Für die Kosten sind 1.800 km als Rechengröße angesetzt. Fahrzeiten sind Schätzungen ohne Liveverkehr. Die Tageslinks sind Orientierungshilfen. Vor Abfahrt echte Parkplatzpins einsetzen und befestigte Straßen bestätigen. Fotos brauchen Internet.
+
+[Alle Tage](Tage.md) · [Nächte und Kosten](Buchungen.md) · [Sicherheit und Plan B](Unterwegs.md)
+
+**Vor der Reservierung** · Das [BMEIA](https://www.bmeia.gv.at/reise-services/reiseinformation/land/marokko/) warnt vor entlegenen Saharazonen Südmarokkos. Die genaue Einordnung von Camp und Strecke ist offen. Bei Unklarheit die Wüstenetappe auslassen. Frühtransfer, erste Gepäckabgabe und Mietwagenrückgabe schriftlich klären.
+
+## Zeitcheck und Quellen
+- **02.01.** Ab 12:15 bleiben 3 h 20 bis zur Rückfahrt aus dem Tal. Rund 2 h für Anfahrt und Gepäck plus 80 Minuten vor Ort. Bei Verspätung direkt zur Küste, sofern ihr fahrtüchtig seid. [Tal und Zufahrt](https://visitagadir.com/en/destinations/paradise-valley/) · [Dämmerung und Sonnenzeiten](https://www.timeanddate.com/astronomy/morocco/agadir)
+- **03.01.** Von 07:45 bis 16:45 sind es neun Stunden. Sieben Stunden am Steuer und 80 Minuten Pause lassen 40 Minuten Reserve. Die Referenz ab Agadir beträgt 5 h 40 ohne Halt. Aourir, Stadtverkehr und Taroudant kommen hinzu. [N10](https://carsalis.com/ait-ben-haddou-depuis-agadir/)
+- **04.01.** 09:15–17:00 ergeben 7 h 45. Mit 5 h Fahrt und 2 h 20 für Amridil, Mittag, Talstopps und Tanken bleiben 25 Minuten. Die obere Schleife ist am empfindlichsten. [Ksar](https://whc.unesco.org/en/list/444/)
+- **05.01.** Von 07:45 bis 16:30 bleiben nach 6 h Fahrt und 1 h 55 Pausen noch 50 Minuten. Die beiden direkten Teilstrecken ergeben rund 4 h, dazu kommen Talzufahrt, Todra und Hoteltransfer. [Boumalne–Tinghir](https://www.rome2rio.com/s/Boumalne-Dades/Tinghir) · [Tinghir–Merzouga](https://www.rome2rio.com/s/Tinghir/Merzouga) · [Hotelzufahrt](https://www.kanzerremal.com/es/hotel-kanz-erremal-touz-azi-el-bide-merzouga-52202-1854)
+- **06.01.** Zwischen Quad-Ende um 11:00 und Camp-Treffpunkt um 14:30 liegen 3½ h. Den exakten Winterstart gibt der Veranstalter vor. [Camp und Leistungen](https://www.mouhoudesertcamp.com/standard-camps/) · [Mondkalender](https://www.timeanddate.com/calendar/monthly.html?country=106&month=1&year=2027)
+- **07.01.** 09:00–17:00 ab Mietwagen. 5½ h reine Fahrt und 2 h 05 für Markt, Parken und Pausen lassen 25 Minuten. Bei sechs Stunden Fahrt den Markt kürzen. [Etappe in Gegenrichtung](https://itinerarymoroccotours.com/private-tours/3-day-back-road-to-the-sahara/) · [Markttage](https://www.petitfute.com/v46242-rissani-52450/c1173-visites-points-d-interet/c976-archeologie-artisanat-science-et-technique/c978-artisanat/382664-souk.html)
+- **08.01.** 07:45 plus 8 h am Steuer, 65 Minuten Pause und 20 Minuten Tanken ergibt 17:10. Nur bei offener Direktverbindung. Keine Gewähr für Zustand oder Umleitungen. [Straßenministerium](https://www.equipement.gov.ma/) · [Wetterwarnungen](https://vigilance.marocmeteo.ma/)
+- **09.01.** Zwischen Terminalankunft und Abflug liegen drei Stunden. Flug und Schaltervorgaben in der persönlichen Buchung prüfen. [Hinflug](https://www.bts.aero/en/flights/flight-schedule-winter-2026-27/departures/) · [Rückflug](https://www.bts.aero/en/flights/flight-schedule-winter-2026-27/arrivals/) · [Marokkanische Zeit](https://www.cg.gov.ma/en/node/13036)

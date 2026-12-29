@@ -19,7 +19,7 @@ Jede Zeile ist eine Nacht mit Abreise am Folgetag. Die Namen sind Suchvorschläg
 
 | Nacht | Erste Wahl | Bei der Anfrage klären |
 |---|---|---|
-| 02.–03.01. | [Hotel Littoral](https://www.google.com/maps/search/?api=1&query=Hotel+Littoral+Aourir) · [Suche](https://www.booking.com/searchresults.de.html?ss=Aourir+Morocco&checkin=2027-01-02&checkout=2027-01-03&group_adults=2&no_rooms=1) | Gepäck ab 13 Uhr, Parkplatz, Taxi zum Strand, Frühstück um 07 Uhr |
+| 02.–03.01. | [Hotel Littoral](https://www.google.com/maps/search/?api=1&query=Hotel+Littoral+Aourir) · [Suche](https://www.booking.com/searchresults.de.html?ss=Aourir+Morocco&checkin=2027-01-02&checkout=2027-01-03&group_adults=2&no_rooms=1) | Check-in gegen 21:00 und bis 22:00 bestätigen, Parkplatz, Frühstück um 07:00 |
 | 03.–04.01. | [Bagdad Café](https://www.google.com/maps/search/?api=1&query=Bagdad+Cafe+Ait+Ben+Haddou) · [Suche](https://www.booking.com/searchresults.de.html?ss=Ait+Ben+Haddou+Morocco&checkin=2027-01-03&checkout=2027-01-04&group_adults=2&no_rooms=1) | Parkplatz, Abendessen, Heizung |
 | 04.–05.01. | [Chez Pierre](https://www.google.com/maps/search/?api=1&query=Chez+Pierre+Dades+Morocco) · [Suche](https://www.booking.com/searchresults.de.html?ss=Boumalne+Dades+Morocco&checkin=2027-01-04&checkout=2027-01-05&group_adults=2&no_rooms=1) | Zeit von der N10, Abendessen, Frühstück vor 08:00 |
 | 05.–06.01. | [Kanz Erremal](https://www.kanzerremal.com/) · [Suche](https://www.booking.com/searchresults.de.html?ss=Merzouga+Morocco&checkin=2027-01-05&checkout=2027-01-06&group_adults=2&no_rooms=1) | Befestigte Zufahrt oder Transfer, Gepäck und Auto am 06.01. |
@@ -30,7 +30,7 @@ Jede Zeile ist eine Nacht mit Abreise am Folgetag. Die Namen sind Suchvorschläg
 Wenn der Preis zu hoch ist, auf der Suche ein Privatzimmer mit eigenem Bad, Heizung und Parkplatz wählen. Endpreis für beide einschließlich Ortstaxe vergleichen. Für die Atlasetappen flexibel stornierbare Zimmer vorziehen.
 
 ## Quad und Camp
-Am 28.12. bei [Merzouga 4x4](https://merzouga4x4.com/es/actividades/excursion-en-quad/) zwei Einzelquads ohne Begleitung für den 06.01. ab 09:00 angefragt. Preis, Gebiet, Pin, Rückholung und Versicherung offen. Ohne klare Zusage entfällt die Fahrt. Bei Mouhou die Kombination Kamel hin und früher Jeep zurück ohne Aufpreis vorab bestätigen lassen. Hoteltransfer und Taxi am Atlantik separat kalkulieren.
+Am 28.12. bei [Merzouga 4x4](https://merzouga4x4.com/es/actividades/excursion-en-quad/) zwei Einzelquads ohne Begleitung für den 06.01. ab 09:00 angefragt. Preis, Gebiet, Pin, Rückholung und Versicherung offen. Ohne klare Zusage entfällt die Fahrt. Bei Mouhou die Kombination Kamel hin und früher Jeep zurück ohne Aufpreis vorab bestätigen lassen. Hoteltransfer und mögliche Abholung an der N1 separat kalkulieren.
 
 ## Budget
 Die folgenden Beträge sind ein Rechenbeispiel für die Gruppe. Sie sind keine zugesagten Hotel- oder Tagespreise.
@@ -46,16 +46,16 @@ Die folgenden Beträge sind ein Rechenbeispiel für die Gruppe. Sie sind keine z
 | Eintritte und Führungen | Reserve | 80 € |
 | **Summe** | **669,80 € pro Person** | **1.339,60 €** |
 
-Zusätzlich 100 € Puffer pro Person vorsehen. Flugpreis, Wien–BTS retour, Zusatzgepäck, Reiseversicherung, mobile Daten und optionale Quad- oder Jeepfahrten fehlen in der Rechnung. Falls das Camp ausfällt, Campbetrag durch zweite Hotelnacht ersetzen. Belege täglich sammeln. Bei gleichmäßiger Teilung bekommt die Person, die mehr bezahlt hat, die halbe Differenz zurück.
+Zusätzlich 100 € Puffer pro Person vorsehen. Flugpreis, Wien–BTS retour, Zusatzgepäck, Reiseversicherung, mobile Daten, mögliche Küstentransfers und optionale Quad- oder Jeepfahrten fehlen in der Rechnung. Falls das Camp ausfällt, Campbetrag durch zweite Hotelnacht ersetzen. Belege täglich sammeln. Bei gleichmäßiger Teilung bekommt die Person, die mehr bezahlt hat, die halbe Differenz zurück.
 
 ## Texte zum Kopieren
 **Auto** – tatsächliches Alter beider Fahrer vor Versand ergänzen.
 
-> Hello, could you confirm a Sandero or similar at Agadir Airport from 2 January 2027 at 11:30 to 9 January at 07:30, flights W6 2609 and W6 2610? We need two named drivers, unlimited mileage and zero excess directly with you for covered damage and theft. Please confirm the final price including age fees, airport delivery, early return, payment fees and cleaning deposit. Are paved roads to Merzouga allowed? Please send the pickup and return pins and accident reporting requirements.
+> Hello, could you confirm a Sandero or similar at Agadir Airport from 2 January 2027 at 11:30 to 9 January at 07:30, flights W6 2609 and W6 2610? We need two named drivers, unlimited mileage and zero excess directly with you for covered damage and theft. Please confirm the final price including age fees, airport delivery, early return, payment fees and cleaning deposit. Are paved roads to Merzouga allowed? Is the final 2–3 km gravel access to the Timlalin car park (30.7488648, -9.8247541) permitted and insured, including underbody damage? Please send the pickup and return pins and accident reporting requirements.
 
 **Hotel**
 
-> Hello, is a private room for two with a private bathroom and heating available for the night of [date]? Please confirm the total including taxes, cancellation deadline, dinner and breakfast times, and send the exact parking location and walking directions.
+> Hello, is a private room for two with a private bathroom and heating available for the night of [date]? For Aourir on 2 January, please confirm late check-in around 21:00, possibly up to 22:00. Please confirm the total including taxes, cancellation deadline, dinner and breakfast times, and send the exact parking location and walking directions.
 
 **Camp**
 

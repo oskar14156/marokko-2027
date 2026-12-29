@@ -8,7 +8,7 @@
 **Straßen und Wasser.** Am Vorabend und morgens [Wetterwarnungen](https://vigilance.marocmeteo.ma/) und [Straßeninformationen](https://www.equipement.gov.ma/) prüfen. Die N10 ersetzt den Tizi n’Tichka. Keine Pisten als Umfahrung. Bei Gewitter oder Hochwasser Schluchten und Bachbetten meiden. Das BMEIA empfiehlt für Wüstentouren und übliche Rundreisen offizielle Veranstalter. Bergtouren nur mit lokalem Guide.
 
 ## Plan B mit denselben Flügen
-- Bei später Landung am 02.01. vom Flughafen direkt zur Unterkunft in Aourir. [Direkte Route](https://www.google.com/maps/dir/?api=1&origin=Agadir+Al+Massira+Airport&destination=Aourir+Morocco&travelmode=driving).
+- 02.01. Nach 12:30 am Flughafen oder bei ungünstigem Wasserstand Paradise Valley auslassen. Ist Timlalin bis 17:00 am nahen bzw. 16:15 am weiter entfernten Parkplatz nicht erreichbar, direkt nach Taghazout. Bei Müdigkeit direkt nach Aourir. [Direkte Route](https://www.google.com/maps/dir/?api=1&origin=Agadir+Al+Massira+Airport&destination=Aourir+Morocco&travelmode=driving).
 - Wenn die N10 am 03.01. gesperrt bleibt, an der Küste bleiben. 03.01. Taghazout, 04.–05.01. Essaouira, 06.01. Aourir, 07.01. Taroudant bei freier Strecke, 08.01. Agadir und Flughafenhotel. Betroffene Nächte sofort umbuchen.
 - Entfällt nur die Wüstenregion, am 05.01. nach Todra zurück nach Boumalne, am 06.01. über Ouarzazate nach Agdz, am 07.01. nach Taroudant und am 08.01. Souk El Had und Atlantik vor dem Flughafenhotel. [Rückweg ab Todra](https://www.google.com/maps/dir/?api=1&origin=Gorges+du+Todgha&destination=Boumalne+Dades&travelmode=driving).
 - 09.01. 07:30 Rückgabe am AGA, 10:50 Heimflug.

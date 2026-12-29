@@ -6,7 +6,7 @@
 
 Flüge laut persönlicher Übersicht. Alle Zeiten lokal. In Marokko gilt GMT, Bratislava liegt im Jänner eine Stunde voraus. Nur die Flüge sind als gebucht bekannt. Die Quad-Anfrage ist offen.
 
-[Tagesplan mit Fotos und Karten](Tage.md) · [14 Alternativen im Bild](Highlights.md) · [Buchungen](Buchungen.md) · [Plan B](Unterwegs.md)
+[Tagesplan mit Fotos und Karten](Tage.md) · [Timlalin und 13 Alternativen](Highlights.md) · [Buchungen](Buchungen.md) · [Plan B](Unterwegs.md)
 
 <a href="https://whereintheworldisnina.com/wp-content/uploads/2018/03/sunset-surf-taghazout.jpg"><img src="https://whereintheworldisnina.com/wp-content/uploads/2018/03/sunset-surf-taghazout.jpg" width="270" alt="Taghazout am Atlantik"></a> <a href="https://upload.wikimedia.org/wikipedia/commons/9/98/The_zigzagging_road_of_the_Dades_Gorge_in_southern_Morocco.jpg"><img src="https://upload.wikimedia.org/wikipedia/commons/9/98/The_zigzagging_road_of_the_Dades_Gorge_in_southern_Morocco.jpg" width="270" alt="Dadès-Serpentinen"></a> <a href="https://www.mouhoudesertcamp.com/wp-content/uploads/2022/04/Standard-desert-camp-merzouga.jpg"><img src="https://www.mouhoudesertcamp.com/wp-content/uploads/2022/04/Standard-desert-camp-merzouga.jpg" width="270" alt="Mouhou Standard"></a>
 
@@ -17,7 +17,7 @@ Aourir statt einer ersten Nacht in Marrakesch. Der Südweg über die N10 wiederh
 
 | Tag | Etappe | Am Steuer | Nacht |
 |---|---|---|---|
-| [Sa 02.01.](Tage.md#tag-1) | Agadir → Aourir → Paradise Valley → Taghazout → Aourir | 2½–3½ h | Aourir |
+| [Sa 02.01.](Tage.md#tag-1) | Agadir → Paradise Valley → Timlalin → Taghazout → Aourir | 4–5 h | Aourir |
 | [So 03.01.](Tage.md#tag-2) | Aourir → Taroudant → Taliouine → Tazenakht → Aït Ben Haddou | 6–7 h | Aït Ben Haddou |
 | [Mo 04.01.](Tage.md#tag-3) | Aït Ben Haddou → Skoura → Rosental → Dadès | 4–5 h | Dadès |
 | [Di 05.01.](Tage.md#tag-4) | Dadès → Tinghir → Todra → Erfoud → Merzouga | 5–6 h | Merzouga |
@@ -26,14 +26,14 @@ Aourir statt einer ersten Nacht in Marrakesch. Der Südweg über die N10 wiederh
 | [Fr 08.01.](Tage.md#tag-7) | Agdz → Tazenakht → Taliouine → Flughafenregion | 6½–8 h | bei AGA |
 | [Sa 09.01.](Tage.md#tag-8) | Villa du Souss → Agadir Al Massira → Bratislava | ¼–¾ h | zu Hause |
 
-**Rund 29–37 Stunden am Steuer.** Die ursprünglichen 29 Stunden wären der günstige Rand. Für die Kosten sind 1.800 km als Rechengröße angesetzt. Fahrzeiten sind Schätzungen ohne Liveverkehr. Die Tageslinks sind Orientierungshilfen. Vor Abfahrt echte Parkplatzpins einsetzen und befestigte Straßen bestätigen. Fotos brauchen Internet.
+**Rund 31–39 Stunden am Steuer.** Die Schätzung setzt beide Stopps am Ankunftstag voraus. Für die Kosten sind 1.800 km als Rechengröße angesetzt. Je 100 km zusätzlich fallen laut Beispiel 7,20 € an. Fahrzeiten sind Schätzungen ohne Liveverkehr. Die Tageslinks sind Orientierungshilfen. Vor Abfahrt echte Parkplatzpins einsetzen und befestigte Straßen bestätigen. Fotos brauchen Internet.
 
 [Alle Tage](Tage.md) · [Nächte und Kosten](Buchungen.md) · [Sicherheit und Plan B](Unterwegs.md)
 
-**Vor der Reservierung** · Das [BMEIA](https://www.bmeia.gv.at/reise-services/reiseinformation/land/marokko/) warnt vor entlegenen Saharazonen Südmarokkos. Die genaue Einordnung von Camp und Strecke ist offen. Bei Unklarheit die Wüstenetappe auslassen. Frühtransfer, erste Gepäckabgabe und Mietwagenrückgabe schriftlich klären.
+**Vor der Reservierung** · Das [BMEIA](https://www.bmeia.gv.at/reise-services/reiseinformation/land/marokko/) warnt vor entlegenen Saharazonen Südmarokkos. Die genaue Einordnung von Camp und Strecke ist offen. Bei Unklarheit die Wüstenetappe auslassen. Frühtransfer, späten Check-in in Aourir und Mietwagenrückgabe schriftlich klären.
 
 ## Zeitcheck und Quellen
-- **02.01.** Ab 12:15 bleiben 3 h 20 bis zur Rückfahrt aus dem Tal. Rund 2 h für Anfahrt und Gepäck plus 80 Minuten vor Ort. Bei Verspätung direkt zur Küste, sofern ihr fahrtüchtig seid. [Tal und Zufahrt](https://visitagadir.com/en/destinations/paradise-valley/) · [Dämmerung und Sonnenzeiten](https://www.timeanddate.com/astronomy/morocco/agadir)
+- **02.01.** 12:00 bis 16:40 sind 4 h 40. 75 Minuten Anfahrt, 105 Minuten im Tal einschließlich Fußwegen und 100 Minuten bis zum Dünenparkplatz verbrauchen das komplette Fenster. Ein längerer Zugang zu den Dünen erfordert den früheren Aufbruch. Zielzeit fürs Abendessen 19:15 und Check-in in Aourir 21:00. [Tal und Zufahrt](https://visitagadir.com/en/destinations/paradise-valley/) · [Dämmerung und Sonnenzeiten](https://www.timeanddate.com/astronomy/morocco/agadir)
 - **03.01.** Von 07:45 bis 16:45 sind es neun Stunden. Sieben Stunden am Steuer und 80 Minuten Pause lassen 40 Minuten Reserve. Die Referenz ab Agadir beträgt 5 h 40 ohne Halt. Aourir, Stadtverkehr und Taroudant kommen hinzu. [N10](https://carsalis.com/ait-ben-haddou-depuis-agadir/)
 - **04.01.** 09:15–17:00 ergeben 7 h 45. Mit 5 h Fahrt und 2 h 20 für Amridil, Mittag, Talstopps und Tanken bleiben 25 Minuten. Die obere Schleife ist am empfindlichsten. [Ksar](https://whc.unesco.org/en/list/444/)
 - **05.01.** Von 07:45 bis 16:30 bleiben nach 6 h Fahrt und 1 h 55 Pausen noch 50 Minuten. Die beiden direkten Teilstrecken ergeben rund 4 h, dazu kommen Talzufahrt, Todra und Hoteltransfer. [Boumalne–Tinghir](https://www.rome2rio.com/s/Boumalne-Dades/Tinghir) · [Tinghir–Merzouga](https://www.rome2rio.com/s/Tinghir/Merzouga) · [Hotelzufahrt](https://www.kanzerremal.com/es/hotel-kanz-erremal-touz-azi-el-bide-merzouga-52202-1854)

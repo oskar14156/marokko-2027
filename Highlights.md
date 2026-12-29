@@ -2,19 +2,19 @@
 
 [Route](README.md) · [Tagesplan](Tage.md) · [Bilder im Browser](Highlights.html)
 
-Diese Ideen sind Alternativen. Die gebuchten Flüge und die sieben geplanten Nächte bleiben unverändert. Alle Zeitfenster sind geschätzt. Aufnahmen und Quellen sind extern verlinkt.
+Timlalin gehört zum Hauptplan. Die übrigen 13 Ziele sind Alternativen. Die gebuchten Flüge und die sieben geplanten Nächte bleiben unverändert. Alle Zeitfenster sind geschätzt. Aufnahmen und Quellen sind extern verlinkt.
 
-## Tauschen, wenn es besser passt
+## Timlalin und mögliche Tausche
 
 ### 1. Timlalin · Dünen am Atlantik
 
 <a href="https://cdn.getyourguide.com/image/format%3Dauto%2Cfit%3Dcrop%2Cgravity%3Dauto%2Cquality%3D60%2Cwidth%3D400%2Cheight%3D265%2Cdpr%3D2/tour_img/2a2640fb687dd05b8bc43ea0b4cb33ffe3769733a6f197e69d87b63c3fdb0b4f.jpeg"><img src="https://cdn.getyourguide.com/image/format%3Dauto%2Cfit%3Dcrop%2Cgravity%3Dauto%2Cquality%3D60%2Cwidth%3D400%2Cheight%3D265%2Cdpr%3D2/tour_img/2a2640fb687dd05b8bc43ea0b4cb33ffe3769733a6f197e69d87b63c3fdb0b4f.jpeg" width="630" alt="Timlalin · Dünen am Atlantik"></a>
 
-**02.01. · Statt Paradise Valley**
+**02.01. · Nach Paradise Valley**
 
-Mein stärkster Tausch für euch. Vom Dünenkamm schaut ihr auf den Atlantik. Ab Taghazout nennt ein lokaler Anbieter etwa 35 km und 30–40 Minuten pro Richtung. Mit Parken und Spaziergang gut 2½ Stunden reservieren. Nur bei frühem Start, trockenem Wetter und ausreichend Energie. Keine zusätzliche Schleife nach dem Tal.
+Ziel 16:40 am bestätigten Stellplatz. Danach Abendessen in Taghazout und erst gegen 21:00 Check-in in Aourir. Bei 20–30 Minuten Fußweg spätestens 16:15 parken, bei kurzem Zugang spätestens 17:00. Sonst direkt nach Taghazout. Die N1 ist asphaltiert. Beim markierten Anbieter folgen laut detaillierter Wegbeschreibung etwa 2–3 km Kies und Sand. Vorher Einfahrt, Parkplatz auch für reine Spaziergänger und Mietwagendeckung bestätigen. Nur trocken und auf festem Untergrund zum Stellplatz. Nie auf Strand oder Dünen fahren. Ohne Freigabe nur legal und sicher früher parken oder Abholung vereinbaren. Der Spaziergang ist laut örtlichem Anbieter ohne Guide möglich.
 
-[Google Maps](https://www.google.com/maps/search/?api=1&query=Dunes+de+Timlalin+Tamri+Morocco) · [Infos](https://www.timlalintrip.com/travel-guide/timlalin-dunes-from-taghazout-and-imsouane) · [Fotoquelle](https://www.getyourguide.com/timlalin-dunes-l176418/)
+[Google Maps](https://www.google.com/maps/search/?api=1&query=30.7488648,-9.8247541) · [Infos](https://timlalinmorocco.com/blog/how-to-get-to-timlalin-dunes-distance-maps-itinerary/) · [Fotoquelle](https://www.getyourguide.com/timlalin-dunes-l176418/)
 
 ### 2. Tamnougalt · Lehmfestung im Drâa-Tal
 
@@ -42,7 +42,7 @@ Für Filmfans der einfachste Tausch. Vom Ksar direkt zu den Studios. Nur bei bes
 
 **02.01. · Bei später Landung**
 
-Wenn es fürs Tal zu spät ist, aber noch zwei Stunden für die Stadt bleiben, könnt ihr mit der Seilbahn hinauf. Betriebszeiten und letzte Rückfahrt prüfen. Dann Taghazout nur zum Abendessen oder direkt nach Aourir.
+Nur wenn beide Naturstopps ausfallen und noch zwei Stunden für die Stadt bleiben, könnt ihr mit der Seilbahn hinauf. Betriebszeiten und letzte Rückfahrt prüfen. Dann Taghazout nur zum Abendessen oder direkt nach Aourir.
 
 [Google Maps](https://www.google.com/maps/search/?api=1&query=Agadir+Oufella+cable+car+station) · [Infos](https://visitagadir.com/en/activites/le-telepherique-une-vue-panoramique-unique-dagadir/) · [Fotoquelle](https://agadiractivitiesguide.com/news/agadir-cable-car-breathtaking-views-over-the-kasbah-bay)
 

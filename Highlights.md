@@ -4,6 +4,24 @@
 
 Timlalin gehört zum Hauptplan. Die übrigen 13 Ziele sind Alternativen. Die gebuchten Flüge und die sieben geplanten Nächte bleiben unverändert. Alle Zeitfenster sind geschätzt. Aufnahmen und Quellen sind extern verlinkt.
 
+## Die Must-sees
+
+Reihenfolge nach Wow-Effekt. Alle sieben sind schon im Plan. Wenn die Zeit knapp wird, zuerst anderes streichen.
+
+| | Ort | Wann | Warum | Nicht verpassen |
+|---|---|---|---|---|
+| 1 | [Erg Chebbi bei Merzouga](https://www.google.com/maps/search/Erg+Chebbi+Morocco/) | [Tag 4 bis 6](Tage.md#tag-5) | Riesige orange Sahara-Dünen | Sonnenaufgang am 06.01. um 07:15, da ist am wenigsten los |
+| 2 | [Aït Ben Haddou](https://www.google.com/maps/search/Ksar+Ait+Ben+Haddou/) | [Tag 2](Tage.md#tag-2) und [3](Tage.md#tag-3) | Altes Lehmdorf, Kulisse für Gladiator | Abends von der Flussseite, morgens ganz hinauf |
+| 3 | [Dadès-Serpentinen](https://www.google.com/maps/search/Restaurant+Timzzillite+Dades/) | [Tag 3](Tage.md#tag-3) | Selbst hochfahren, dann von oben auf die Kurven schauen | Vor der Dunkelheit oben sein |
+| 4 | [Timlalin](https://www.google.com/maps/search/?api=1&query=30.7488648,-9.8247541) | [Tag 1](Tage.md#tag-1) | Sanddünen direkt am Atlantik | Sonnenuntergang um 17:49 |
+| 5 | [Todra-Schlucht](https://www.google.com/maps/search/Gorges+du+Todgha/) | [Tag 4](Tage.md#tag-4) | Sehr enge, hohe Felswände | Zu Fuß durch den engsten Teil |
+| 6 | [Monkey Fingers](https://www.google.com/maps/search/?api=1&query=31.439826,-5.992739) | [Tag 3](Tage.md#tag-3) | Felsen wie riesige Finger | Kurz aussteigen und hingehen |
+| 7 | [Paradise Valley](https://www.google.com/maps/search/?api=1&query=Paradise+Valley+Agadir+parking) | [Tag 1](Tage.md#tag-1) | Palmen und Felsbecken | Nur wenn Wasser drin ist und die Zeit passt |
+
+**Zuerst streichen** · Safrankooperative, Kasbah Amridil, Rosental-Stopp, N’Kob.
+
+**Noch zu entscheiden** · [Tamnougalt](https://www.google.com/maps/search/?api=1&query=Kasbah+Tamnougalt+Morocco) an Tag 6 statt der Pause in N’Kob. Altes Lehmdorf mit Palmenoase, 6 km von Agdz. Geht nur, wenn ihr bis 15:45 dort seid.
+
 ## Timlalin und mögliche Tausche
 
 ### 1. Timlalin · Dünen am Atlantik

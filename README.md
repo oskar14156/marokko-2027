@@ -3,6 +3,8 @@
 ### 👉 [Tag 1 · Sa 02.01. öffnen](Tage.md#tag-1)
 [Tag 2](Tage.md#tag-2) · [Tag 3](Tage.md#tag-3) · [Tag 4](Tage.md#tag-4) · [Tag 5](Tage.md#tag-5) · [Tag 6](Tage.md#tag-6) · [Tag 7](Tage.md#tag-7) · [Tag 8](Tage.md#tag-8)
 
+⭐ [Die 7 Must-sees](Highlights.md#die-must-sees)
+
 Stand der Planung: 31.12.2026
 
 **02.–09. Jänner 2027 · zwei Reisende · sieben Nächte · zwei eingetragene Fahrer vorausgesetzt**

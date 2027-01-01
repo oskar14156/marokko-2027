@@ -12,7 +12,7 @@ Timlalin gehört zum Hauptplan. Die übrigen 13 Ziele sind Alternativen. Die geb
 
 **02.01. · Nach Paradise Valley**
 
-Ziel 16:40 am bestätigten Stellplatz. Danach Abendessen in Taghazout und erst gegen 21:00 Check-in in Aourir. Bei 20–30 Minuten Fußweg spätestens 16:15 parken, bei kurzem Zugang spätestens 17:00. Sonst direkt nach Taghazout. Die N1 ist asphaltiert. Beim markierten Anbieter folgen laut detaillierter Wegbeschreibung etwa 2–3 km Kies und Sand. Vorher Einfahrt, Parkplatz auch für reine Spaziergänger und Mietwagendeckung bestätigen. Nur trocken und auf festem Untergrund zum Stellplatz. Nie auf Strand oder Dünen fahren. Ohne Freigabe nur legal und sicher früher parken oder Abholung vereinbaren. Der Spaziergang ist laut örtlichem Anbieter ohne Guide möglich.
+Ziel 16:40 am bestätigten Stellplatz. Danach Abendessen in Taghazout und erst gegen 21:30 Check-in in Inezgane. Bei 20–30 Minuten Fußweg spätestens 16:15 parken, bei kurzem Zugang spätestens 17:00. Sonst direkt nach Taghazout. Die N1 ist asphaltiert. Beim markierten Anbieter folgen laut detaillierter Wegbeschreibung etwa 2–3 km Kies und Sand. Vorher Einfahrt, Parkplatz auch für reine Spaziergänger und Mietwagendeckung bestätigen. Nur trocken und auf festem Untergrund zum Stellplatz. Nie auf Strand oder Dünen fahren. Ohne Freigabe nur legal und sicher früher parken oder Abholung vereinbaren. Der Spaziergang ist laut örtlichem Anbieter ohne Guide möglich.
 
 [Google Maps](https://www.google.com/maps/search/?api=1&query=30.7488648,-9.8247541) · [Infos](https://timlalinmorocco.com/blog/how-to-get-to-timlalin-dunes-distance-maps-itinerary/) · [Fotoquelle](https://www.getyourguide.com/timlalin-dunes-l176418/)
 
@@ -42,7 +42,7 @@ Für Filmfans der einfachste Tausch. Vom Ksar direkt zu den Studios. Nur bei bes
 
 **02.01. · Bei später Landung**
 
-Nur wenn beide Naturstopps ausfallen und noch zwei Stunden für die Stadt bleiben, könnt ihr mit der Seilbahn hinauf. Betriebszeiten und letzte Rückfahrt prüfen. Dann Taghazout nur zum Abendessen oder direkt nach Aourir.
+Nur wenn beide Naturstopps ausfallen und noch zwei Stunden für die Stadt bleiben, könnt ihr mit der Seilbahn hinauf. Betriebszeiten und letzte Rückfahrt prüfen. Dann Taghazout nur zum Abendessen oder direkt zum Hotel in Inezgane.
 
 [Google Maps](https://www.google.com/maps/search/?api=1&query=Agadir+Oufella+cable+car+station) · [Infos](https://visitagadir.com/en/activites/le-telepherique-une-vue-panoramique-unique-dagadir/) · [Fotoquelle](https://agadiractivitiesguide.com/news/agadir-cable-car-breathtaking-views-over-the-kasbah-bay)
 

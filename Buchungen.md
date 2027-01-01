@@ -1,7 +1,7 @@
 [Übersicht](README.md) · [Tagesprogramm](Tage.md) · [Sicherheit](Unterwegs.md)
 
 # Reservierungen für zwei Personen
-Stand 28.12.2026. Nur die Flüge sind gebucht. Preise aus früherer Suche können sich ändern. Eine Anfrage gilt erst nach schriftlicher Zusage des Anbieters als bestätigt.
+Stand 31.12.2026. Laut Planung sind nur die Flüge gebucht. Preise aus früherer Suche können sich ändern. Eine Anfrage gilt erst nach schriftlicher Zusage des Anbieters als bestätigt.
 
 ## Auto · offen
 [PAFRENT Sandero mit Reisedaten](https://pafrent.com/fr/flotte/dacia-sandero/?pafre_pickup=58&pafre_dropoff=58&pafre_start=2027-01-02T11:30&pafre_end=2027-01-09T07:30) · [Alle Modelle](https://pafrent.com/fr/?pafre_search=1&pafre_pickup=58&pafre_dropoff=58&pafre_start=2027-01-02T11%3A30&pafre_end=2027-01-09T07%3A30&trp-form-language=fr#available-fleet) · [Versicherung](https://pafrent.com/car-rental-agadir-insurance-excess-guide/) · [Bedingungen](https://pafrent.com/fr/termes-et-conditions/)
@@ -19,7 +19,7 @@ Jede Zeile ist eine Nacht mit Abreise am Folgetag. Die Namen sind Suchvorschläg
 
 | Nacht | Erste Wahl | Bei der Anfrage klären |
 |---|---|---|
-| 02.–03.01. | [Hotel Littoral](https://www.google.com/maps/search/?api=1&query=Hotel+Littoral+Aourir) · [Suche](https://www.booking.com/searchresults.de.html?ss=Aourir+Morocco&checkin=2027-01-02&checkout=2027-01-03&group_adults=2&no_rooms=1) | Check-in gegen 21:00 und bis 22:00 bestätigen, Parkplatz, Frühstück um 07:00 |
+| 02.–03.01. | [Hotel Al Mamoun, Inezgane](https://www.google.com/maps/search/Hotel+Al+Mamoun+Inezgane/) · [Zimmer](https://www.booking.com/hotel/ma/al-mamoun.html?checkin=2027-01-02&checkout=2027-01-03&group_adults=2) · [Suche Inezgane](https://www.booking.com/searchresults.de.html?ss=Inezgane&checkin=2027-01-02&checkout=2027-01-03&group_adults=2) · bei Müdigkeit [Aourir](https://www.booking.com/searchresults.de.html?ss=Aourir+Morocco&checkin=2027-01-02&checkout=2027-01-03&group_adults=2&no_rooms=1) | Ankunft gegen 21:30 bestätigen, Parkplatz, Frühstück um 07:00 |
 | 03.–04.01. | [Bagdad Café](https://www.google.com/maps/search/?api=1&query=Bagdad+Cafe+Ait+Ben+Haddou) · [Suche](https://www.booking.com/searchresults.de.html?ss=Ait+Ben+Haddou+Morocco&checkin=2027-01-03&checkout=2027-01-04&group_adults=2&no_rooms=1) | Parkplatz, Abendessen, Heizung |
 | 04.–05.01. | [Chez Pierre](https://www.google.com/maps/search/?api=1&query=Chez+Pierre+Dades+Morocco) · [Suche](https://www.booking.com/searchresults.de.html?ss=Boumalne+Dades+Morocco&checkin=2027-01-04&checkout=2027-01-05&group_adults=2&no_rooms=1) | Zeit von der N10, Abendessen, Frühstück vor 08:00 |
 | 05.–06.01. | [Kanz Erremal](https://www.kanzerremal.com/) · [Suche](https://www.booking.com/searchresults.de.html?ss=Merzouga+Morocco&checkin=2027-01-05&checkout=2027-01-06&group_adults=2&no_rooms=1) | Befestigte Zufahrt oder Transfer, Gepäck und Auto am 06.01. |
@@ -30,7 +30,19 @@ Jede Zeile ist eine Nacht mit Abreise am Folgetag. Die Namen sind Suchvorschläg
 Wenn der Preis zu hoch ist, auf der Suche ein Privatzimmer mit eigenem Bad, Heizung und Parkplatz wählen. Endpreis für beide einschließlich Ortstaxe vergleichen. Für die Atlasetappen flexibel stornierbare Zimmer vorziehen.
 
 ## Quad und Camp
-Am 28.12. bei [Merzouga 4x4](https://merzouga4x4.com/es/actividades/excursion-en-quad/) zwei Einzelquads ohne Begleitung für den 06.01. ab 09:00 angefragt. Preis, Gebiet, Pin, Rückholung und Versicherung offen. Ohne klare Zusage entfällt die Fahrt. Bei Mouhou die Kombination Kamel hin und früher Jeep zurück ohne Aufpreis vorab bestätigen lassen. Hoteltransfer und mögliche Abholung an der N1 separat kalkulieren.
+Für den 06.01. ab 09:00 zwei Einzelquads mit eigenem Guide. Noch nichts zugesagt. Camp und Quad getrennt buchen, das ist günstiger.
+
+| Anbieter mit Guide | 2 Stunden pro Person | 3 Stunden pro Person | WhatsApp |
+|---|---:|---:|---|
+| [Merzouga Quad Rental](https://www.merzougaquad.com/merzouga-quad-prices/) · Favorit | 50–55 € | 75–80 € | [+212 667 850 421](https://wa.me/212667850421) |
+| [ATV Quad Merzouga](https://atvquadmerzouga.com/tours/) | 50 € | – | [+212 661 388 350](https://wa.me/212661388350) |
+| [IS Adventure](https://www.is-adventure.com/quad/) · CFORCE 450 | 75 € | 110 € | [+212 639 709 000](https://wa.me/212639709000) |
+
+Empfehlung sind drei Stunden, wenn sie höchstens 70–75 € pro Person kosten. Vorher klären: nur ihr zwei, Hubraum, echte Fahrzeit, Selbstbehalt bei Schäden, keine Shopping-Stopps.
+
+**Ohne Guide** · Nomad Expeditions und Viaje al Desierto haben abgesagt. Von [Merzouga 4x4](https://merzouga4x4.com/es/actividades/excursion-en-quad/) und den übrigen Angeschriebenen war bis 31.12. keine Zusage bekannt. Ob freies Fahren erlaubt ist, blieb ungeklärt.
+
+**Camp** · Bei Mouhou die Kombination Kamel hin und früher Jeep zurück ohne Aufpreis vorab bestätigen lassen. Hoteltransfer und mögliche Abholung an der N1 separat kalkulieren.
 
 ## Budget
 Die folgenden Beträge sind ein Rechenbeispiel für die Gruppe. Sie sind keine zugesagten Hotel- oder Tagespreise.
@@ -55,7 +67,7 @@ Zusätzlich 100 € Puffer pro Person vorsehen. Flugpreis, Wien–BTS retour, Zu
 
 **Hotel**
 
-> Hello, is a private room for two with a private bathroom and heating available for the night of [date]? For Aourir on 2 January, please confirm late check-in around 21:00, possibly up to 22:00. Please confirm the total including taxes, cancellation deadline, dinner and breakfast times, and send the exact parking location and walking directions.
+> Hello, is a private room for two with a private bathroom and heating available for the night of [date]? For Inezgane on 2 January, please confirm late check-in around 21:30, possibly up to 22:00. Please confirm the total including taxes, cancellation deadline, dinner and breakfast times, and send the exact parking location and walking directions.
 
 **Camp**
 
